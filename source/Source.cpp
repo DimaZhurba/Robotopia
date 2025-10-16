@@ -7,22 +7,6 @@
 namespace fs = std::filesystem;
 using json = nlohmann::json;
 
-std::vector<std::string> FileToStrVector(std::string filename)
-{
-    std::ifstream ifs(filename, std::ios_base::in);
-    std::string str;
-    std::vector<std::string> strVector;
-    if (ifs.is_open())
-    {
-        while (std::getline(ifs, str))
-        {
-            strVector.push_back(str);
-        }
-        ifs.close();
-    }
-    return strVector;
-}
-
 std::vector<std::string> NamesForState(const std::vector<std::string>& names, const std::string& state)
 {
     std::vector<std::string> results;
@@ -44,8 +28,6 @@ std::vector<std::string> NamesForState(const std::vector<std::string>& names, co
 
 int main()
 {
-    std::string strMaleNames = fs::current_path().string() + "\\MaleNames.txt";
-    std::string strFemaleNames = fs::current_path().string() + "\\FemaleNames.txt";
     std::string jsonFilePath = fs::current_path().string() + "\\Robotopia.json";
 
     std::ifstream ifs(jsonFilePath, std::ios_base::in);
@@ -53,8 +35,8 @@ int main()
     ifs >> j;
 
     auto states = j["States"].get<std::vector<std::string>>();
-    auto maleNames = FileToStrVector(strMaleNames);
-    auto femaleNames = FileToStrVector(strFemaleNames);
+    auto maleNames = j["MaleNames"].get<std::vector<std::string>>();
+    auto femaleNames = j["FemaleNames"].get<std::vector<std::string>>();
 
     srand(time(0));
 

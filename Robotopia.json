@@ -1,56 +1,16 @@
 {
 	"Name": "Robotopia",
+	"MaleNames":
+	[
+		"Aaron","Adam","Alan","Albert","Alexander","Andrew","Anthony","Arthur","Austin","Benjamin","Billy","Bobby","Bradley","Brandon","Brian","Bruce","Bryan","Carl","Charles","Chase","Christian","Christopher","Daniel","David","Dennis","Donald","Douglas","Dylan","Edward","Elijah","Eric","Frank","Gabriel","Gary","George","Gerald","Gregory","Harold","Henry","Jack","Jacob","James","Jason","Jeffrey","Jeremy","Jerry","Jesse","Joe","John","Johnny","Jordan","Jose","Joseph","Joshua","Juan","Justin","Keith","Kenneth","Kevin","Kyle","Larry","Logan","Louis","Mark","Mason","Matthew","Michael","Nathan","Nicholas","Noah","Patrick","Paul","Peter","Philip","Ralph","Randy","Raymond","Richard","Robert","Roger","Ronald","Roy","Eugene","Russell","Ryan","Samuel","Scott","Sean","Stephen","Steven","Terry","Thomas","Timothy","Tyler","Vincent","Walter","Wayne","William","Willie","Zachary"
+	],
+	"FemaleNames":
+	[
+		"Aaliyah","Abigail","Adeline","Alexa","Alexandra","Alice","Allison","Amelia","Anna","Ariana","Arianna","Audrey","Aurora","Autumn","Ava","Avery","Bailey","Bella","Brielle","Brooklyn","Camila","Caroline","Charlotte","Chloe","Claire","Clara","Cora","Delilah","Eleanor","Elena","Eliana","Elizabeth","Ella","Emery","Emilia","Emily","Emma","Eva","Evelyn","Everly","Gabriella","Genesis","Gianna","Gianna","Grace","Hadley","Hailey","Harper","Hazel","Isabella","Isabelle","Ivy","Jasmine","Josephine","Julia","Katherine","Kaylee","Kennedy","Kinsley","Lily","London","Lucy","Luna","Lydia","Madeline","Madelyn","Madison","Mary","Maya","Melanie","Mia","Morgan","Naomi","Nevaeh","Nora","Nova","Olivia","Paisley","Peyton","Piper","Quinn","Raelynn","Reese","Riley","Ruby","Rylee","Sadie","Samantha","Sarah","Savannah","Scarlett","Serenity","Skylar","Sophia","Sophie","Victoria","Vivian","Willow","Zoey"
+
+	],
 	"States":
 	[
-		"Alabama",
-		"Alaska",
-		"Arizona",
-		"Arkansas",
-		"California",
-		"Colorado",
-		"Connecticut",
-		"Delaware",
-		"Florida",
-		"Georgia",
-		"Hawaii",
-		"Idaho",
-		"Illinois",
-		"Indiana",
-		"Iowa",
-		"Kansas",
-		"Kentucky",
-		"Louisiana",
-		"Maine",
-		"Maryland",
-		"Massachusetts",
-		"Michigan",
-		"Minnesota",
-		"Mississippi",
-		"Missouri",
-		"Montana",
-		"Nebraska",
-		"Nevada",
-		"New Hampshire",
-		"New Jersey",
-		"New Mexico",
-		"New York",
-		"North Carolina",
-		"North Dakota",
-		"Ohio",
-		"Oklahoma",
-		"Oregon",
-		"Pennsylvania",
-		"Rhode Island",
-		"South Carolina",
-		"South Dakota",
-		"Tennessee",
-		"Texas",
-		"Utah",
-		"Vermont",
-		"Virginia",
-		"Washington",
-		"West Virginia",
-		"Wisconsin",
-		"Wyoming"
+		"Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"
 	]
 }
